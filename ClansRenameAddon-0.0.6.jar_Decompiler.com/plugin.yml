@@ -1,0 +1,6 @@
+name: ClansRenameAddon
+author: Phloxz
+version: 0.0.6
+main: ClansRenameAddon.Main
+api-version: 1.13
+depend: [Clans]

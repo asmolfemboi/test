@@ -1,0 +1,6 @@
+name: ClansKillAddon
+author: Phloxz
+version: 0.0.4
+main: ClansKillAddon.Main
+api-version: 1.13
+depend: [Clans]

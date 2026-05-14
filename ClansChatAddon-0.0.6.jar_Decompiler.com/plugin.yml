@@ -1,0 +1,6 @@
+name: ClansChatAddon
+author: Phloxz
+version: 0.0.6
+main: ClansChatAddon.Main
+api-version: 1.13
+depend: [Clans]

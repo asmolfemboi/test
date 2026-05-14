@@ -1,0 +1,8 @@
+name: Clans
+author: Phloxz
+version: 0.4.5
+main: Clans.Main
+api-version: 1.13
+
+commands:
+  clan:

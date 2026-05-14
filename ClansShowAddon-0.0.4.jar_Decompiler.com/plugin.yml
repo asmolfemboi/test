@@ -1,0 +1,6 @@
+name: ClansShowAddon
+author: Phloxz
+version: 0.0.4
+main: ClansShowAddon.Main
+api-version: 1.13
+depend: [Clans]

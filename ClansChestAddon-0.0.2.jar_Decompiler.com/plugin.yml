@@ -1,0 +1,6 @@
+name: ClansChestAddon
+author: Phloxz
+version: 0.0.2
+main: ClansChestAddon.Main
+api-version: 1.13
+depend: [Clans]

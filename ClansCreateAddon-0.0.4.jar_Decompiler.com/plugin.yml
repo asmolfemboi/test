@@ -1,0 +1,6 @@
+name: ClansCreateAddon
+author: Phloxz
+version: 0.0.4
+main: ClansCreateAddon.Main
+api-version: 1.13
+depend: [Clans]
